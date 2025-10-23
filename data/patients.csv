@@ -1,0 +1,8 @@
+PatientID,Age,Sex,BloodPressure,Cholesterol,Diagnosis
+1,45,M,120,200,Healthy
+2,60,F,140,240,Heart Disease
+3,30,M,110,180,Healthy
+4,55,F,135,220,High Cholesterol
+5,25,M,115,190,Healthy
+6,70,F,160,260,Hypertension
+7,50,M,130,210,Heart Disease
